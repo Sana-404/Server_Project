@@ -13,5 +13,5 @@ while True:
     client ,addr = s.accept()
     print("connected to: ", addr)
     
-    client.send("Connection established successfully!")
+    client.send("Connection established successfully!".encode())
     client.close()
