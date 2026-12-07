@@ -3,9 +3,10 @@ import socket
 s = socket.socket(socket.AF_INET, socket.SOCK_STREAM, 0)
 port = 4444
 
-s.bind('',port)
+s.bind(('',port))
 
 s.listen(5)
+print("Socket created!\nNow listening on port ", port)
 
 while True:
     
